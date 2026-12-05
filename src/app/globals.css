@@ -1,1 +1,39 @@
 @import "tailwindcss";
+
+@theme {
+  --color-brand-blue: #009FE3;
+  --color-brand-red: #E21B23;
+  --color-brand-navy: #101820;
+  --color-brand-black: #111111;
+  --color-brand-white: #FFFFFF;
+  --color-brand-light: #F5F7F9;
+  --color-brand-border: #E5E7EB;
+
+  --font-sans: var(--font-inter);
+}
+
+@layer base {
+  * {
+    border-color: var(--color-brand-border);
+  }
+  body {
+    background-color: var(--color-brand-white);
+    color: var(--color-brand-navy);
+    font-family: var(--font-sans), sans-serif;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    letter-spacing: -0.02em;
+  }
+}
+
+@layer utilities {
+  .hero-gradient {
+    background: linear-gradient(to right, var(--color-brand-black), var(--color-brand-navy));
+  }
+  .bg-grid {
+    background-size: 40px 40px;
+    background-image: linear-gradient(to right, rgba(0, 0, 0, 0.04) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(0, 0, 0, 0.04) 1px, transparent 1px);
+  }
+}
