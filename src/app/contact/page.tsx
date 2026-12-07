@@ -192,8 +192,8 @@ export default function ContactPage() {
                       </div>
                       <div>
                         <h4 className="text-base font-bold text-brand-navy">Phone Support</h4>
-                        <p className="text-gray-500 text-sm">+1 (555) 123-4567</p>
-                        <p className="text-gray-500 text-sm">Mon - Fri: 8:00 AM - 7:00 PM</p>
+                        <a href="tel:+918291823626" className="text-gray-500 hover:text-brand-blue text-sm transition-colors block">+91 8291823626</a>
+                        <p className="text-gray-500 text-sm">Mon - Sat: 9:30 AM - 8:00 PM</p>
                       </div>
                     </div>
                     
@@ -203,8 +203,7 @@ export default function ContactPage() {
                       </div>
                       <div>
                         <h4 className="text-base font-bold text-brand-navy">Direct Email</h4>
-                        <p className="text-gray-500 text-sm">hello@globaladvertising.com</p>
-                        <p className="text-gray-500 text-sm">quotes@globaladvertising.com</p>
+                        <a href="mailto:globaladv2017@gmail.com" className="text-gray-500 hover:text-brand-blue text-sm transition-colors block">globaladv2017@gmail.com</a>
                       </div>
                     </div>
 
@@ -215,8 +214,9 @@ export default function ContactPage() {
                       <div>
                         <h4 className="text-base font-bold text-brand-navy">Production & Office</h4>
                         <p className="text-gray-500 text-sm leading-relaxed">
-                          123 Creative Avenue, Suite 400<br/>
-                          New York, NY 10001, United States
+                          Shop No. 13, Ground Floor, Shafi Estate,<br/>
+                          Near Munjal Nagar Complex, GM Highway Signal,<br/>
+                          Chembur (W), Mumbai - 89.
                         </p>
                       </div>
                     </div>

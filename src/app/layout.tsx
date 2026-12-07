@@ -87,9 +87,19 @@ const organizationJsonLd = {
   name: SITE_NAME,
   url: SITE_URL,
   image: `${SITE_URL}${DEFAULT_OG_IMAGE}`,
+  telephone: "+91 8291823626",
+  email: "globaladv2017@gmail.com",
+  address: {
+    "@type": "PostalAddress",
+    streetAddress:
+      "Shop No. 13, Ground Floor, Shafi Estate, Near Munjal Nagar Complex, GM Highway Signal, Chembur (W)",
+    addressLocality: "Mumbai",
+    postalCode: "400089",
+    addressCountry: "IN",
+  },
   description:
     "Full-service digital printing, large-format outdoor advertising, LED signage, exhibition fabrication, and corporate branding solutions.",
-  areaServed: "Global",
+  areaServed: "Mumbai, India & Global",
   serviceType: [
     "Large Format Printing",
     "Outdoor Advertising & Hoardings",

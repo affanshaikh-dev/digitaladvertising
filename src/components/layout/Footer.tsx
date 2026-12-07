@@ -14,9 +14,17 @@ export const Footer = () => {
             <Link href="/" className="flex items-center gap-2 mb-6">
               <Image src={logoImg} alt="Global Logo" width={150} height={50} className="h-12 w-auto object-contain brightness-0 invert" />
             </Link>
-            <p className="text-gray-400 max-w-sm mb-8">
+            <p className="text-gray-400 max-w-sm mb-6">
               From large-format printing to complete branding solutions, Global Advertising helps businesses create powerful physical experiences that get noticed.
             </p>
+            <div className="space-y-2 text-sm text-gray-400 mb-8 max-w-sm">
+              <p>Shop No. 13, Ground Floor, Shafi Estate, Near Munjal Nagar Complex, GM Highway Signal, Chembur (W), Mumbai - 89.</p>
+              <p>
+                <a href="tel:+918291823626" className="hover:text-white transition-colors">+91 8291823626</a>
+                {' · '}
+                <a href="mailto:globaladv2017@gmail.com" className="hover:text-white transition-colors">globaladv2017@gmail.com</a>
+              </p>
+            </div>
             <div className="flex gap-4">
               {/* Social icons placeholder */}
               <div className="w-10 h-10 rounded-full border border-gray-700 flex items-center justify-center hover:bg-[var(--color-brand-blue)] hover:border-[var(--color-brand-blue)] transition-colors cursor-pointer">
