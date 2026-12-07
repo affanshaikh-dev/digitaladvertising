@@ -1,8 +1,17 @@
-import React from 'react';
+import type { Metadata } from 'next';
 import { SectionHeader } from '@/components/ui/SectionHeader';
 import { Button } from '@/components/ui/Button';
 import { createClient } from '@/lib/supabase/server';
 import { ImageFallback } from '@/components/ui/ImageFallback';
+
+export const metadata: Metadata = {
+  title: 'About Us',
+  description:
+    'Learn about Global Advertising—our mission, production machinery, and end-to-end approach to commercial printing, signage, and physical brand execution.',
+  alternates: {
+    canonical: '/about',
+  },
+};
 
 export default async function AboutPage() {
   const supabase = await createClient();

@@ -1,8 +1,17 @@
-import React from 'react';
+import type { Metadata } from 'next';
 import { SectionHeader } from '@/components/ui/SectionHeader';
 import { ArrowRight } from 'lucide-react';
 import Link from 'next/link';
 import { ImageFallback } from '@/components/ui/ImageFallback';
+
+export const metadata: Metadata = {
+  title: 'Advertising & Printing Blog',
+  description:
+    'Insights, guides, and industry best practices on large format printing, outdoor billboard design, color profiles, and sustainable branding.',
+  alternates: {
+    canonical: '/blog',
+  },
+};
 
 export default function BlogPage() {
   const blogs = [

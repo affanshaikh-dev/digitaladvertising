@@ -1,7 +1,7 @@
 import { createServerClient } from '@supabase/ssr'
 import { NextResponse, type NextRequest } from 'next/server'
 
-export async function middleware(request: NextRequest) {
+export async function proxy(request: NextRequest) {
   const { pathname } = request.nextUrl
 
   // FAST PATH: Skip auth check entirely for non-admin routes
@@ -60,7 +60,7 @@ export async function middleware(request: NextRequest) {
 export const config = {
   matcher: [
     /*
-     * Only run middleware on /admin routes to avoid unnecessary overhead on public pages
+     * Only run proxy on /admin routes to avoid unnecessary overhead on public pages
      */
     '/admin/:path*',
   ],

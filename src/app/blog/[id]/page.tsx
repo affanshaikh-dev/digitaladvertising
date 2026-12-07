@@ -1,6 +1,33 @@
+import type { Metadata } from 'next';
 import Link from 'next/link';
 import { ArrowLeft } from 'lucide-react';
 import { ImageFallback } from '@/components/ui/ImageFallback';
+import { SITE_NAME, SITE_URL } from '@/lib/seo';
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ id: string }>;
+}): Promise<Metadata> {
+  const { id } = await params;
+  const title = 'The Future of Large Format Printing in Retail Environments';
+  const description =
+    'Discover how modern large-format printing, sustainable inks, and architectural graphics transform physical retail spaces.';
+
+  return {
+    title,
+    description,
+    alternates: {
+      canonical: `/blog/${id}`,
+    },
+    openGraph: {
+      title: `${title} | ${SITE_NAME}`,
+      description,
+      type: 'article',
+      url: `${SITE_URL}/blog/${id}`,
+    },
+  };
+}
 
 export default async function BlogDetailPage({ 
   params 

@@ -1,7 +1,16 @@
-import React from 'react';
+import type { Metadata } from 'next';
 import Link from 'next/link';
 import { SectionHeader } from '@/components/ui/SectionHeader';
 import { Layers, Printer, Crop, Maximize, MapPin, Star, Sparkles, Building2, PanelTop, Megaphone, Flag, CalendarDays } from 'lucide-react';
+
+export const metadata: Metadata = {
+  title: 'Printing & Advertising Services',
+  description:
+    'Explore our full range of digital printing, flex and vinyl banners, outdoor hoardings, shop branding, exhibition displays, and commercial offset printing services.',
+  alternates: {
+    canonical: '/services',
+  },
+};
 
 export default function ServicesPage() {
   const createSlug = (name: string) => name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)+/g, '');

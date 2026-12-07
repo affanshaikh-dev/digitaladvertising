@@ -1,7 +1,16 @@
-import React from 'react';
+import type { Metadata } from 'next';
 import { SectionHeader } from '@/components/ui/SectionHeader';
 import { ArrowRight, ExternalLink } from 'lucide-react';
 import { ImageFallback } from '@/components/ui/ImageFallback';
+
+export const metadata: Metadata = {
+  title: 'Featured Projects & Portfolio',
+  description:
+    'Browse completed retail store branding, outdoor billboard campaigns, corporate signage, and exhibition fabrication projects by Global Advertising.',
+  alternates: {
+    canonical: '/projects',
+  },
+};
 
 export default function ProjectsPage() {
   const categories = [
