@@ -1,3 +1,4 @@
+import React from 'react';
 import type { Metadata } from 'next';
 import { SectionHeader } from '@/components/ui/SectionHeader';
 import { Button } from '@/components/ui/Button';
@@ -44,7 +45,16 @@ export default async function AboutPage() {
       <div className="max-w-[1380px] mx-auto">
         <SectionHeader 
           label={content.header_label}
-          title={<span dangerouslySetInnerHTML={{ __html: content.header_title.replace(/\n/g, '<br/>') }} />}
+          title={
+            <span>
+              {content.header_title.split('\n').map((line: string, i: number) => (
+                <React.Fragment key={i}>
+                  {i > 0 && <br />}
+                  {line}
+                </React.Fragment>
+              ))}
+            </span>
+          }
           description={content.header_description}
         />
 

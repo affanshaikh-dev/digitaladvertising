@@ -3,24 +3,51 @@
 import { createClient } from '@/lib/supabase/server'
 import { revalidatePath } from 'next/cache'
 
+function isSafeImageUrl(value: string): boolean {
+  if (!value) return true
+  if (value.startsWith('/')) return !value.startsWith('//')
+  try {
+    const parsed = new URL(value)
+    return parsed.protocol === 'https:' || parsed.protocol === 'http:'
+  } catch {
+    return false
+  }
+}
+
 export async function updateAboutUs(formData: FormData) {
   const supabase = await createClient()
 
+  const {
+    data: { user },
+    error: authError,
+  } = await supabase.auth.getUser()
+
+  if (authError || !user) {
+    return { success: false, error: 'Unauthorized' }
+  }
+
+  const mainImageUrl = String(formData.get('main_image_url') ?? '').trim()
+  if (!isSafeImageUrl(mainImageUrl)) {
+    return { success: false, error: 'Invalid image URL' }
+  }
+
+  const getField = (key: string) => String(formData.get(key) ?? '').trim()
+
   const data = {
-    header_label: formData.get('header_label') as string,
-    header_title: formData.get('header_title') as string,
-    header_description: formData.get('header_description') as string,
-    main_image_url: formData.get('main_image_url') as string,
-    mission_title: formData.get('mission_title') as string,
-    mission_p1: formData.get('mission_p1') as string,
-    mission_p2: formData.get('mission_p2') as string,
-    approach_title: formData.get('approach_title') as string,
-    approach_step1_title: formData.get('approach_step1_title') as string,
-    approach_step1_desc: formData.get('approach_step1_desc') as string,
-    approach_step2_title: formData.get('approach_step2_title') as string,
-    approach_step2_desc: formData.get('approach_step2_desc') as string,
-    approach_step3_title: formData.get('approach_step3_title') as string,
-    approach_step3_desc: formData.get('approach_step3_desc') as string,
+    header_label: getField('header_label'),
+    header_title: getField('header_title'),
+    header_description: getField('header_description'),
+    main_image_url: mainImageUrl,
+    mission_title: getField('mission_title'),
+    mission_p1: getField('mission_p1'),
+    mission_p2: getField('mission_p2'),
+    approach_title: getField('approach_title'),
+    approach_step1_title: getField('approach_step1_title'),
+    approach_step1_desc: getField('approach_step1_desc'),
+    approach_step2_title: getField('approach_step2_title'),
+    approach_step2_desc: getField('approach_step2_desc'),
+    approach_step3_title: getField('approach_step3_title'),
+    approach_step3_desc: getField('approach_step3_desc'),
     updated_at: new Date().toISOString(),
   }
 
@@ -36,6 +63,6 @@ export async function updateAboutUs(formData: FormData) {
   // Revalidate the frontend about page so it updates instantly
   revalidatePath('/about')
   revalidatePath('/admin/about-us')
-  
+
   return { success: true }
 }

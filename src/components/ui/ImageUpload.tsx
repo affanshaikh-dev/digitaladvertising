@@ -24,9 +24,28 @@ export function ImageUpload({ value, onChange }: ImageUploadProps) {
       }
 
       const file = event.target.files[0]
-      const fileExt = file.name.split('.').pop()
-      const fileName = `${Math.random().toString(36).substring(2)}.${fileExt}`
-      const filePath = `uploads/${fileName}`
+      const allowedTypes: Record<string, string> = {
+        'image/jpeg': 'jpg',
+        'image/png': 'png',
+        'image/webp': 'webp',
+        'image/gif': 'gif',
+        'image/avif': 'avif',
+      }
+      const fileExt = allowedTypes[file.type]
+      if (!fileExt) {
+        throw new Error('Only JPG, PNG, WebP, GIF, and AVIF images are allowed.')
+      }
+
+      const maxSizeBytes = 5 * 1024 * 1024
+      if (file.size > maxSizeBytes) {
+        throw new Error('Image size must be 5 MB or less.')
+      }
+
+      const uniqueId =
+        typeof crypto !== 'undefined' && typeof crypto.randomUUID === 'function'
+          ? crypto.randomUUID()
+          : `${Date.now()}-${Math.random().toString(36).substring(2)}`
+      const filePath = `uploads/${uniqueId}.${fileExt}`
 
       // Upload the file to the "public-images" bucket
       const { error: uploadError } = await supabase.storage
