@@ -111,6 +111,8 @@ export default function TestimonialsPage() {
                   src={t.avatar} 
                   fallbackSrc="/images/avatar-placeholder.svg"
                   alt={t.name} 
+                  width={48}
+                  height={48}
                   className="w-12 h-12 rounded-full object-cover border border-gray-200" 
                 />
                 <div>

@@ -1,0 +1,27 @@
+{
+  "output": {
+    "filePath": "repomix-output.xml",
+    "style": "xml",
+    "compress": true,
+    "removeComments": false,
+    "removeEmptyLines": true,
+    "showLineNumbers": false
+  },
+  "include": ["src/**/*", "package.json", "next.config.ts", "tsconfig.json", "AGENTS.md"],
+  "ignore": {
+    "useGitignore": true,
+    "useDefaultPatterns": true,
+    "customPatterns": [
+      ".next/**",
+      "node_modules/**",
+      "graphify-out/**",
+      "playwright-report/**",
+      "test-results/**",
+      "public/**",
+      "deploy.tar.gz",
+      "package-lock.json",
+      "repomix-output.*",
+      ".env*"
+    ]
+  }
+}

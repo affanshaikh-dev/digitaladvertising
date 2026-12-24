@@ -1,5 +1,6 @@
 import React from 'react';
 import { SectionHeader } from '../ui/SectionHeader';
+import { ImageFallback } from '../ui/ImageFallback';
 import { Building2, ShoppingBag, Calendar, Briefcase, Utensils, GraduationCap, HeartPulse } from 'lucide-react';
 import Link from 'next/link';
 
@@ -9,43 +10,50 @@ export const Industries = () => {
       id: "real-estate",
       title: "Real Estate",
       description: "Site branding, hoardings, banners and property marketing.",
-      icon: <Building2 className="w-8 h-8" />
+      icon: <Building2 className="w-6 h-6" />,
+      image: "/images/Industries We Serve/Real Estate.png"
     },
     {
       id: "retail",
       title: "Retail & Showrooms",
       description: "Store branding, displays and promotional graphics.",
-      icon: <ShoppingBag className="w-8 h-8" />
+      icon: <ShoppingBag className="w-6 h-6" />,
+      image: "/images/Industries We Serve/Retail & Showrooms.png"
     },
     {
       id: "events",
       title: "Events & Exhibitions",
       description: "Standees, backdrops, signage and event branding.",
-      icon: <Calendar className="w-8 h-8" />
+      icon: <Calendar className="w-6 h-6" />,
+      image: "/images/Industries We Serve/Events & Exhibitions.png"
     },
     {
       id: "corporate",
       title: "Corporate",
       description: "Business stationery, reports, brochures and branding.",
-      icon: <Briefcase className="w-8 h-8" />
+      icon: <Briefcase className="w-6 h-6" />,
+      image: "/images/Industries We Serve/Corporate.png"
     },
     {
       id: "restaurants",
       title: "Restaurants & Hospitality",
       description: "Menus, signage, promotional graphics and displays.",
-      icon: <Utensils className="w-8 h-8" />
+      icon: <Utensils className="w-6 h-6" />,
+      image: "/images/Industries We Serve/Restaurants & Hospitality.png"
     },
     {
       id: "education",
       title: "Education",
       description: "Student IDs, certificates, brochures and event materials.",
-      icon: <GraduationCap className="w-8 h-8" />
+      icon: <GraduationCap className="w-6 h-6" />,
+      image: "/images/Industries We Serve/Education.png"
     },
     {
       id: "healthcare",
       title: "Healthcare",
       description: "Hospital signage, brochures, ID cards and promotional materials.",
-      icon: <HeartPulse className="w-8 h-8" />
+      icon: <HeartPulse className="w-6 h-6" />,
+      image: "/images/Industries We Serve/Healthcare.png"
     }
   ];
 
@@ -62,22 +70,32 @@ export const Industries = () => {
             <Link 
               href={`/industries/${industry.id}`}
               key={industry.id} 
-              className="bg-white p-8 rounded-3xl border border-brand-border hover:shadow-lg hover:border-brand-blue/30 group transition-all duration-300 flex flex-col items-start"
+              className="bg-white rounded-3xl border border-brand-border hover:shadow-lg hover:border-brand-blue/30 group transition-all duration-300 flex flex-col overflow-hidden"
             >
-              <div className="w-16 h-16 rounded-2xl bg-brand-light flex items-center justify-center text-brand-navy group-hover:bg-brand-blue group-hover:text-white transition-colors mb-6">
-                {industry.icon}
+              <div className="relative h-44 w-full overflow-hidden bg-gray-100">
+                <ImageFallback
+                  src={industry.image}
+                  alt={industry.title}
+                  sizes="(max-width: 768px) 100vw, (max-width: 1280px) 50vw, 25vw"
+                  className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                />
+                <div className="absolute bottom-3 left-4 w-11 h-11 rounded-xl bg-white/95 backdrop-blur-sm flex items-center justify-center text-brand-navy group-hover:bg-brand-blue group-hover:text-white transition-colors shadow-sm">
+                  {industry.icon}
+                </div>
               </div>
-              <h3 className="text-xl font-bold text-brand-navy mb-3 group-hover:text-brand-blue transition-colors">
-                {industry.title}
-              </h3>
-              <p className="text-gray-600 group-hover:text-gray-900 transition-colors">
-                {industry.description}
-              </p>
+              <div className="p-6 flex-1">
+                <h3 className="text-xl font-bold text-brand-navy mb-2 group-hover:text-brand-blue transition-colors">
+                  {industry.title}
+                </h3>
+                <p className="text-gray-600 text-sm group-hover:text-gray-900 transition-colors">
+                  {industry.description}
+                </p>
+              </div>
             </Link>
           ))}
           <Link 
             href="/industries"
-            className="bg-brand-navy p-8 rounded-3xl border border-brand-navy hover:bg-brand-blue hover:border-brand-blue group transition-all duration-300 flex flex-col items-center justify-center text-center"
+            className="bg-brand-navy p-8 rounded-3xl border border-brand-navy hover:bg-brand-blue hover:border-brand-blue group transition-all duration-300 flex flex-col items-center justify-center text-center min-h-[260px]"
           >
             <h3 className="text-xl font-bold text-white mb-2">
               View All Industries

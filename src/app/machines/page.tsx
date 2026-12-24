@@ -18,7 +18,7 @@ const machines = [
     speed: "Up to 120 sqm/hr",
     resolution: "1200 x 1200 dpi",
     applications: "Outdoor Banners, Highway Hoardings, Vehicle Wraps, Building Facades",
-    image: "https://images.unsplash.com/photo-1612444530582-fc66184b1635?auto=format&fit=crop&q=80&w=800",
+    image: "/images/Technology impression/Large Format Printer.png",
     highlights: ["Odorless, eco-friendly prints", "Instant dry & ready for finishing", "Extreme UV & scratch resistance"]
   },
   {
@@ -29,7 +29,7 @@ const machines = [
     speed: "Up to 80 sqm/hr",
     resolution: "1440 x 1440 dpi",
     applications: "Sunboard, Acrylic, Glass, Wood, Metal Sheets, Corrugated Plastic",
-    image: "https://images.unsplash.com/photo-1598522325052-16e6d1fdd28c?auto=format&fit=crop&q=80&w=800",
+    image: "/images/Technology impression/UV Printer.png",
     highlights: ["Vibrant white ink layer", "Embossed & textured print effects", "No lamination required"]
   },
   {
@@ -40,7 +40,7 @@ const machines = [
     speed: "Up to 5,000 sheets/hr",
     resolution: "2400 x 2400 dpi",
     applications: "Brochures, Catalogues, Corporate Stationery, Packaging Prototypes",
-    image: "https://images.unsplash.com/photo-1572901925345-7317929cd4be?auto=format&fit=crop&q=80&w=800",
+    image: "/images/Technology impression/Digital Production Press.png",
     highlights: ["Exact Pantone matching", "Variable data printing support", "Ultra-fine typography definition"]
   }
 ];

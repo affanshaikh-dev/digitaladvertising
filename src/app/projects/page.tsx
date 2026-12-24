@@ -22,37 +22,37 @@ export default function ProjectsPage() {
       id: 1,
       title: "Retail Store Branding",
       category: "SHOP BRANDING",
-      image: "https://images.unsplash.com/photo-1600861194942-f883de0dfe96?auto=format&fit=crop&q=80&w=800"
+      image: "/images/Work that speaks/Retail Store Branding.png"
     },
     {
       id: 2,
       title: "Outdoor Campaign",
       category: "LARGE FORMAT PRINTING",
-      image: "/images/hero-showcase.jpg"
+      image: "/images/Work that speaks/Outdoor Campaign.png"
     },
     {
       id: 3,
       title: "Event Branding",
       category: "EXHIBITION",
-      image: "https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&q=80&w=800"
+      image: "/images/Work that speaks/EXHIBITION Event Branding.png"
     },
     {
       id: 4,
       title: "Corporate Printing",
       category: "OFFSET PRINTING",
-      image: "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&q=80&w=800"
+      image: "/images/Work that speaks/Corporate Printing.png"
     },
     {
       id: 5,
       title: "Product Catalogue",
       category: "DIGITAL PRINTING",
-      image: "https://images.unsplash.com/photo-1586075010923-2dd4570fb338?auto=format&fit=crop&q=80&w=800"
+      image: "/images/Work that speaks/Retail Store 1.png"
     },
     {
       id: 6,
       title: "Highway Hoarding",
       category: "LARGE FORMAT",
-      image: "https://images.unsplash.com/photo-1559132297-b248a803e6cd?auto=format&fit=crop&q=80&w=800"
+      image: "/images/Digital and brand/New folder/Hoarding Banner Printing.png"
     }
   ];
 

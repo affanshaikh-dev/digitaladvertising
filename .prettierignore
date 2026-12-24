@@ -1,0 +1,11 @@
+.next/
+node_modules/
+out/
+build/
+graphify-out/
+playwright-report/
+test-results/
+package-lock.json
+repomix-output.*
+deploy.tar.gz
+.env*

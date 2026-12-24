@@ -58,10 +58,11 @@ export default async function AboutPage() {
           description={content.header_description}
         />
 
-        <div className="w-full h-[400px] md:h-[600px] rounded-3xl overflow-hidden mb-24">
+        <div className="relative w-full h-[400px] md:h-[600px] rounded-3xl overflow-hidden mb-24">
           <ImageFallback 
             src={content.main_image_url}
             alt="Global Advertising Studio" 
+            sizes="100vw"
             className="w-full h-full object-cover"
           />
         </div>

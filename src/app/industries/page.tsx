@@ -13,43 +13,43 @@ const industries = [
     id: "real-estate",
     title: "Real Estate",
     description: "Site branding, hoardings, and premium property marketing materials designed to sell.",
-    image: "https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&q=80&w=800"
+    image: "/images/Industries We Serve/Real Estate.png"
   },
   {
     id: "retail",
     title: "Retail & Showrooms",
     description: "Immersive in-store graphics, window displays, and complete shop branding.",
-    image: "https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&q=80&w=800"
+    image: "/images/Industries We Serve/Retail & Showrooms.png"
   },
   {
     id: "events",
     title: "Events & Exhibitions",
     description: "High-impact standees, backdrops, and wayfinding signage for large scale events.",
-    image: "https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&q=80&w=800"
+    image: "/images/Industries We Serve/Events & Exhibitions.png"
   },
   {
     id: "corporate",
     title: "Corporate",
     description: "Professional business stationery, custom wallpaper, and office branding solutions.",
-    image: "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&q=80&w=800"
+    image: "/images/Industries We Serve/Corporate.png"
   },
   {
     id: "restaurants",
     title: "Restaurants & Hospitality",
     description: "Durable backlit menus, table standees, and ambient wall graphics.",
-    image: "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&q=80&w=800"
+    image: "/images/Industries We Serve/Restaurants & Hospitality.png"
   },
   {
     id: "education",
     title: "Education",
     description: "Campus wayfinding, student lanyards, ID cards, and promotional banners.",
-    image: "https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&q=80&w=800"
+    image: "/images/Industries We Serve/Education.png"
   },
   {
     id: "healthcare",
     title: "Healthcare",
     description: "Compliance-ready hospital signage, informational brochures, and ID badges.",
-    image: "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&q=80&w=800"
+    image: "/images/Industries We Serve/Healthcare.png"
   }
 ];
 

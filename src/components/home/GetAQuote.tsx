@@ -17,14 +17,20 @@ export const GetAQuote = () => {
           transition={{ duration: 0.8 }}
           className="bg-brand-blue rounded-[40px] overflow-hidden relative flex flex-col md:flex-row items-center justify-between p-12 md:p-20 shadow-2xl shadow-brand-blue/20"
         >
-          {/* Background Graphic / Mesh */}
-          <div className="absolute top-0 right-0 w-full h-full overflow-hidden pointer-events-none">
-            <div className="absolute -top-[50%] -right-[10%] w-[80%] h-[200%] bg-white/10 rotate-12 blur-3xl rounded-full mix-blend-overlay"></div>
+          {/* Background Image & Gradient Overlay */}
+          <div className="absolute inset-0 z-0 pointer-events-none">
+            <ImageFallback
+              src="/images/hero-showcase.jpg"
+              alt="Commercial signage and large-format printing background"
+              sizes="(max-width: 1380px) 100vw, 1380px"
+              className="w-full h-full object-cover"
+            />
+            <div className="absolute inset-0 bg-gradient-to-r from-brand-blue/95 via-brand-blue/85 to-brand-navy/80" />
           </div>
 
-          <div className="relative z-10 max-w-2xl mb-12 md:mb-0">
+          <div className="relative z-10 max-w-2xl mb-10 md:mb-0">
             <span className="text-white/80 font-bold uppercase tracking-wider text-sm mb-3 block">
-              Let's Work Together
+              Let&apos;s Work Together
             </span>
             <h2 className="text-4xl md:text-5xl lg:text-[60px] font-medium text-white leading-tight mb-8 tracking-tight">
               Ready to make your brand impossible to ignore?
@@ -38,23 +44,18 @@ export const GetAQuote = () => {
               </Link>
               <Link 
                 href="/contact"
-                className="inline-flex items-center gap-2 bg-white/10 hover:bg-white/20 text-white border border-white/20 rounded-full px-7 py-4 font-bold transition-colors"
+                className="inline-flex items-center gap-2 bg-white/10 hover:bg-white/20 text-white border border-white/20 rounded-full px-7 py-4 font-bold transition-colors backdrop-blur-sm"
               >
                 Contact Us
               </Link>
             </div>
           </div>
 
-          <div className="relative z-10 hidden md:block">
-            {/* Creative Avatar / Image cluster */}
-            <div className="relative w-64 h-64 rounded-full bg-white/20 backdrop-blur-sm border-8 border-white/10 flex items-center justify-center overflow-hidden">
-               <ImageFallback src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&q=80&w=400" fallbackSrc="/images/avatar-placeholder.svg" alt="Team member" className="w-full h-full object-cover" />
-            </div>
-            
+          <div className="relative z-10 hidden md:flex items-end justify-end self-end">
             <motion.div 
               animate={{ y: [0, -10, 0] }}
               transition={{ repeat: Infinity, duration: 3, ease: "easeInOut" }}
-              className="absolute -bottom-6 -left-10 bg-white rounded-2xl p-4 shadow-xl border border-gray-100 flex items-center gap-3"
+              className="bg-white rounded-2xl p-4 px-5 shadow-xl border border-gray-100 flex items-center gap-3"
             >
               <div className="w-10 h-10 bg-green-100 text-green-600 rounded-full flex items-center justify-center font-bold">✓</div>
               <div>

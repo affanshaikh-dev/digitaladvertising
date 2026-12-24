@@ -10,28 +10,28 @@ export const FeaturedProjects = () => {
       id: 1,
       title: "Retail Store Branding",
       category: "SHOP BRANDING",
-      image: "https://images.unsplash.com/photo-1600861194942-f883de0dfe96?auto=format&fit=crop&q=80&w=1200",
+      image: "/images/Work that speaks/Retail Store Branding.png",
       className: "col-span-1 md:col-span-2 row-span-2 h-[400px] md:h-full"
     },
     {
       id: 2,
       title: "Outdoor Campaign",
       category: "LARGE FORMAT PRINTING",
-      image: "/images/hero-showcase.jpg",
+      image: "/images/Work that speaks/Outdoor Campaign.png",
       className: "col-span-1 h-[240px]"
     },
     {
       id: 3,
       title: "Event Branding",
       category: "EXHIBITION",
-      image: "https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&q=80&w=800",
+      image: "/images/Work that speaks/EXHIBITION Event Branding.png",
       className: "col-span-1 h-[240px]"
     },
     {
       id: 4,
       title: "Corporate Printing",
       category: "OFFSET PRINTING",
-      image: "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&q=80&w=800",
+      image: "/images/Work that speaks/Corporate Printing.png",
       className: "col-span-1 md:col-span-2 h-[240px]"
     }
   ];

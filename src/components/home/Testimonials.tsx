@@ -85,7 +85,7 @@ export const Testimonials = () => {
                     "{t.quote}"
                   </p>
                   <div className="flex items-center gap-4">
-                    <ImageFallback src={t.avatar} fallbackSrc="/images/avatar-placeholder.svg" alt={t.name} className="w-14 h-14 rounded-full object-cover" />
+                    <ImageFallback src={t.avatar} fallbackSrc="/images/avatar-placeholder.svg" alt={t.name} width={56} height={56} className="w-14 h-14 rounded-full object-cover" />
                     <div>
                       <h4 className="font-bold text-brand-navy">{t.name}</h4>
                       <p className="text-sm text-gray-500">{t.role}</p>

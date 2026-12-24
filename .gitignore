@@ -30,8 +30,18 @@ yarn-debug.log*
 yarn-error.log*
 .pnpm-debug.log*
 
-# env files (can opt-in for committing if needed)
+# env & confidential files
+.env
 .env*
+!.env.example
+*.key
+*.p12
+*.pfx
+*.crt
+*.secret*
+secrets/
+/playwright/.auth/
+deploy.tar.gz
 
 # vercel
 .vercel
@@ -39,3 +49,9 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# vibe coding toolkit outputs
+/graphify-out/
+/playwright-report/
+/test-results/
+repomix-output.*
