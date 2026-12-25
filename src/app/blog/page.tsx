@@ -21,7 +21,7 @@ export default function BlogPage() {
       category: "Printing",
       description: "How new technologies are allowing brands to create more immersive in-store experiences using sustainable materials.",
       date: "Oct 24, 2026",
-      image: "/images/Work that speaks/Retail Store Branding.png"
+      image: "/images/projects/retail-store-branding.webp"
     },
     {
       id: 2,
@@ -29,7 +29,7 @@ export default function BlogPage() {
       category: "Branding",
       description: "In an increasingly digital world, physical touchpoints like premium business cards and corporate stationery stand out more than ever.",
       date: "Oct 18, 2026",
-      image: "/images/Work that speaks/Corporate Printing.png"
+      image: "/images/projects/corporate-printing.webp"
     },
     {
       id: 3,
@@ -37,7 +37,7 @@ export default function BlogPage() {
       category: "Advertising",
       description: "Best practices for creating billboard and hoarding designs that communicate your message in 3 seconds or less.",
       date: "Oct 12, 2026",
-      image: "/images/Work that speaks/Outdoor Campaign.png"
+      image: "/images/projects/outdoor-campaign.webp"
     },
     {
       id: 4,
@@ -45,7 +45,7 @@ export default function BlogPage() {
       category: "Design",
       description: "Everything you need to print before your next major corporate exhibition or trade show.",
       date: "Oct 05, 2026",
-      image: "/images/Work that speaks/EXHIBITION Event Branding.png"
+      image: "/images/projects/exhibition-event-branding.webp"
     },
     {
       id: 5,
@@ -53,7 +53,7 @@ export default function BlogPage() {
       category: "Printing",
       description: "The difference between RGB, CMYK, and Pantone colors and why it matters for your corporate identity.",
       date: "Sep 28, 2026",
-      image: "/images/Technology impression/Digital Production Press.png"
+      image: "/images/machines/digital-production-press.webp"
     },
     {
       id: 6,
@@ -61,7 +61,7 @@ export default function BlogPage() {
       category: "Business",
       description: "How to reduce your brand's carbon footprint by choosing the right materials and inks for your campaigns.",
       date: "Sep 20, 2026",
-      image: "/images/Digital and brand/Digital Printing/Eco-Solvent Printing.png"
+      image: "/images/services/eco-solvent-printing.webp"
     }
   ];
 

@@ -22,37 +22,37 @@ export default function ProjectsPage() {
       id: 1,
       title: "Retail Store Branding",
       category: "SHOP BRANDING",
-      image: "/images/Work that speaks/Retail Store Branding.png"
+      image: "/images/projects/retail-store-branding.webp"
     },
     {
       id: 2,
       title: "Outdoor Campaign",
       category: "LARGE FORMAT PRINTING",
-      image: "/images/Work that speaks/Outdoor Campaign.png"
+      image: "/images/projects/outdoor-campaign.webp"
     },
     {
       id: 3,
       title: "Event Branding",
       category: "EXHIBITION",
-      image: "/images/Work that speaks/EXHIBITION Event Branding.png"
+      image: "/images/projects/exhibition-event-branding.webp"
     },
     {
       id: 4,
       title: "Corporate Printing",
       category: "OFFSET PRINTING",
-      image: "/images/Work that speaks/Corporate Printing.png"
+      image: "/images/projects/corporate-printing.webp"
     },
     {
       id: 5,
       title: "Product Catalogue",
       category: "DIGITAL PRINTING",
-      image: "/images/Work that speaks/Retail Store 1.png"
+      image: "/images/projects/retail-store-1.webp"
     },
     {
       id: 6,
       title: "Highway Hoarding",
       category: "LARGE FORMAT",
-      image: "/images/Digital and brand/New folder/Hoarding Banner Printing.png"
+      image: "/images/services/hoarding-banner-printing.webp"
     }
   ];
 

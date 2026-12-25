@@ -8,21 +8,21 @@ import { CheckCircle2, Image as ImageIcon, Info, Target } from 'lucide-react';
 import { ImageFallback } from '@/components/ui/ImageFallback';
 
 const INDUSTRY_IMAGES: Record<string, string> = {
-  "real-estate": "/images/Industries We Serve/Real Estate.png",
-  "retail": "/images/Industries We Serve/Retail & Showrooms.png",
-  "events": "/images/Industries We Serve/Events & Exhibitions.png",
-  "events-exhibitions": "/images/Industries We Serve/Events & Exhibitions.png",
-  "corporate": "/images/Industries We Serve/Corporate.png",
-  "restaurants": "/images/Industries We Serve/Restaurants & Hospitality.png",
-  "hospitality": "/images/Industries We Serve/Restaurants & Hospitality.png",
-  "education": "/images/Industries We Serve/Education.png",
-  "healthcare": "/images/Industries We Serve/Healthcare.png",
+  "real-estate": "/images/industries/real-estate.webp",
+  "retail": "/images/industries/retail-showrooms.webp",
+  "events": "/images/industries/events-exhibitions.webp",
+  "events-exhibitions": "/images/industries/events-exhibitions.webp",
+  "corporate": "/images/industries/corporate.webp",
+  "restaurants": "/images/industries/restaurants-hospitality.webp",
+  "hospitality": "/images/industries/restaurants-hospitality.webp",
+  "education": "/images/industries/education.webp",
+  "healthcare": "/images/industries/healthcare.webp",
 };
 
 export default function IndustryDetailPage() {
   const params = useParams();
   const slug = typeof params?.slug === 'string' ? params.slug : '';
-  const heroImage = INDUSTRY_IMAGES[slug] || "/images/Industries We Serve/Corporate.png";
+  const heroImage = INDUSTRY_IMAGES[slug] || "/images/industries/corporate.webp";
   
   const formattedTitle = slug.split('-').map(word => word.charAt(0).toUpperCase() + word.slice(1)).join(' ');
 
@@ -173,13 +173,13 @@ export default function IndustryDetailPage() {
               className="grid grid-cols-2 md:grid-cols-3 gap-6"
             >
               <div className="relative h-[250px] rounded-3xl overflow-hidden bg-gray-100">
-                <ImageFallback src="/images/Work that speaks/Retail Store Branding.png" alt="Retail branding sample" sizes="(max-width: 768px) 50vw, 33vw" className="w-full h-full object-cover hover:scale-110 transition-transform duration-500" />
+                <ImageFallback src="/images/projects/retail-store-branding.webp" alt="Retail branding sample" sizes="(max-width: 768px) 50vw, 33vw" className="w-full h-full object-cover hover:scale-110 transition-transform duration-500" />
               </div>
               <div className="relative h-[250px] rounded-3xl overflow-hidden bg-gray-100">
-                <ImageFallback src="/images/Work that speaks/EXHIBITION Event Branding.png" alt="Event branding sample" sizes="(max-width: 768px) 50vw, 33vw" className="w-full h-full object-cover hover:scale-110 transition-transform duration-500" />
+                <ImageFallback src="/images/projects/exhibition-event-branding.webp" alt="Event branding sample" sizes="(max-width: 768px) 50vw, 33vw" className="w-full h-full object-cover hover:scale-110 transition-transform duration-500" />
               </div>
               <div className="relative h-[250px] rounded-3xl overflow-hidden bg-gray-100">
-                <ImageFallback src="/images/Work that speaks/Corporate Printing.png" alt="Corporate printing sample" sizes="(max-width: 768px) 50vw, 33vw" className="w-full h-full object-cover hover:scale-110 transition-transform duration-500" />
+                <ImageFallback src="/images/projects/corporate-printing.webp" alt="Corporate printing sample" sizes="(max-width: 768px) 50vw, 33vw" className="w-full h-full object-cover hover:scale-110 transition-transform duration-500" />
               </div>
             </motion.div>
           )}

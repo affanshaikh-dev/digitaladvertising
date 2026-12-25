@@ -14,7 +14,7 @@ export const Hero = () => {
         {/* Full-bleed Hero Background Image */}
         <div className="absolute inset-0 z-0 pointer-events-none">
           <ImageFallback
-            src="/images/home bg.png"
+            src="/images/home-bg.webp"
             alt="Advertising and printing showcase"
             className="w-full h-full object-cover"
             sizes="(max-width: 1380px) 100vw, 1380px"

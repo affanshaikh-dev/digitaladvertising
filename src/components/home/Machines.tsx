@@ -10,7 +10,7 @@ export const Machines = () => {
       technology: "Latex Technology",
       capability: "Up to 3.2m width",
       applications: "Outdoor Banners, Vehicle Wraps",
-      image: "/images/Technology impression/Large Format Printer.png"
+      image: "/images/machines/large-format-printer.webp"
     },
     {
       id: 2,
@@ -18,7 +18,7 @@ export const Machines = () => {
       technology: "UV Curing",
       capability: "Direct to rigid materials",
       applications: "Sunboard, Acrylic, Glass, Wood",
-      image: "/images/Technology impression/UV Printer.png"
+      image: "/images/machines/uv-printer.webp"
     },
     {
       id: 3,
@@ -26,7 +26,7 @@ export const Machines = () => {
       technology: "Digital Offset",
       capability: "High speed, high resolution",
       applications: "Brochures, Catalogues, Books",
-      image: "/images/Technology impression/Digital Production Press.png"
+      image: "/images/machines/digital-production-press.webp"
     }
   ];
 

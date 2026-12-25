@@ -13,7 +13,7 @@ export const ServicesOverview = () => {
       title: "Digital Printing",
       description: "High-precision printing solutions using state-of-the-art technology for both indoor and outdoor applications.",
       icon: <Printer className="w-8 h-8 text-brand-navy" />,
-      image: "/images/Digital and brand/Digital Printing/Flex Printing.png",
+      image: "/images/services/flex-printing.webp",
       link: "/services",
       items: [
         "Flex Printing",
@@ -29,7 +29,7 @@ export const ServicesOverview = () => {
       title: "Display & Branding",
       description: "Transform spaces and capture attention with our comprehensive physical branding and structural display solutions.",
       icon: <PanelTop className="w-8 h-8 text-brand-navy" />,
-      image: "/images/Digital and brand/New folder/Shop Branding.png",
+      image: "/images/services/shop-branding.webp",
       link: "/services",
       items: [
         "Standee Printing",

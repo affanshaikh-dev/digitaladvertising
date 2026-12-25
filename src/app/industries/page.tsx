@@ -13,43 +13,43 @@ const industries = [
     id: "real-estate",
     title: "Real Estate",
     description: "Site branding, hoardings, and premium property marketing materials designed to sell.",
-    image: "/images/Industries We Serve/Real Estate.png"
+    image: "/images/industries/real-estate.webp"
   },
   {
     id: "retail",
     title: "Retail & Showrooms",
     description: "Immersive in-store graphics, window displays, and complete shop branding.",
-    image: "/images/Industries We Serve/Retail & Showrooms.png"
+    image: "/images/industries/retail-showrooms.webp"
   },
   {
     id: "events",
     title: "Events & Exhibitions",
     description: "High-impact standees, backdrops, and wayfinding signage for large scale events.",
-    image: "/images/Industries We Serve/Events & Exhibitions.png"
+    image: "/images/industries/events-exhibitions.webp"
   },
   {
     id: "corporate",
     title: "Corporate",
     description: "Professional business stationery, custom wallpaper, and office branding solutions.",
-    image: "/images/Industries We Serve/Corporate.png"
+    image: "/images/industries/corporate.webp"
   },
   {
     id: "restaurants",
     title: "Restaurants & Hospitality",
     description: "Durable backlit menus, table standees, and ambient wall graphics.",
-    image: "/images/Industries We Serve/Restaurants & Hospitality.png"
+    image: "/images/industries/restaurants-hospitality.webp"
   },
   {
     id: "education",
     title: "Education",
     description: "Campus wayfinding, student lanyards, ID cards, and promotional banners.",
-    image: "/images/Industries We Serve/Education.png"
+    image: "/images/industries/education.webp"
   },
   {
     id: "healthcare",
     title: "Healthcare",
     description: "Compliance-ready hospital signage, informational brochures, and ID badges.",
-    image: "/images/Industries We Serve/Healthcare.png"
+    image: "/images/industries/healthcare.webp"
   }
 ];
 

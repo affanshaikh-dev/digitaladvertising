@@ -17,21 +17,21 @@ export default function ServicesPage() {
   const createSlug = (name: string) => name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)+/g, '');
 
   const digitalServices = [
-    { title: "Flex Printing", image: "/images/Digital and brand/Digital Printing/Flex Printing.png", icon: <Printer className="w-5 h-5 text-brand-blue" />, desc: "Durable and flexible PVC printing for outdoor and indoor displays." },
-    { title: "Star Flex Printing", image: "/images/Digital and brand/Digital Printing/Star Flex Printing.png", icon: <Star className="w-5 h-5 text-brand-blue" />, desc: "Premium grade flex with a glossy finish for high-end vibrant banners." },
-    { title: "Vinyl Printing", image: "/images/Digital and brand/Digital Printing/Vinyl Printing.png", icon: <Layers className="w-5 h-5 text-brand-blue" />, desc: "Adhesive graphics perfect for walls, windows, and vehicle wrapping." },
-    { title: "Eco-Solvent Printing", image: "/images/Digital and brand/Digital Printing/Eco-Solvent Printing.png", icon: <Sparkles className="w-5 h-5 text-brand-blue" />, desc: "Environmentally friendly inks producing high-resolution, long-lasting prints." },
-    { title: "UV Eco Printing", image: "/images/Digital and brand/Digital Printing/Uv Eco Printing.png", icon: <Crop className="w-5 h-5 text-brand-blue" />, desc: "Ultra-fast drying UV inks providing supreme durability against fading." },
-    { title: "High-Resolution Digital Printing", image: "/images/Digital and brand/Digital Printing/High Resolution Digital Printing.png", icon: <Maximize className="w-5 h-5 text-brand-blue" />, desc: "Razor-sharp imagery for close-viewing materials like posters and menus." },
+    { title: "Flex Printing", image: "/images/services/flex-printing.webp", icon: <Printer className="w-5 h-5 text-brand-blue" />, desc: "Durable and flexible PVC printing for outdoor and indoor displays." },
+    { title: "Star Flex Printing", image: "/images/services/star-flex-printing.webp", icon: <Star className="w-5 h-5 text-brand-blue" />, desc: "Premium grade flex with a glossy finish for high-end vibrant banners." },
+    { title: "Vinyl Printing", image: "/images/services/vinyl-printing.webp", icon: <Layers className="w-5 h-5 text-brand-blue" />, desc: "Adhesive graphics perfect for walls, windows, and vehicle wrapping." },
+    { title: "Eco-Solvent Printing", image: "/images/services/eco-solvent-printing.webp", icon: <Sparkles className="w-5 h-5 text-brand-blue" />, desc: "Environmentally friendly inks producing high-resolution, long-lasting prints." },
+    { title: "UV Eco Printing", image: "/images/services/uv-eco-printing.webp", icon: <Crop className="w-5 h-5 text-brand-blue" />, desc: "Ultra-fast drying UV inks providing supreme durability against fading." },
+    { title: "High-Resolution Digital Printing", image: "/images/services/high-resolution-digital-printing.webp", icon: <Maximize className="w-5 h-5 text-brand-blue" />, desc: "Razor-sharp imagery for close-viewing materials like posters and menus." },
   ];
 
   const displayServices = [
-    { title: "Standee Printing", image: "/images/Digital and brand/New folder/Standee Printing.png", icon: <PanelTop className="w-5 h-5 text-brand-blue" />, desc: "Portable and impactful freestanding displays for stores and events." },
-    { title: "Roll-Up Standees", image: "/images/Digital and brand/New folder/Roll-Up Standees.png", icon: <CalendarDays className="w-5 h-5 text-brand-blue" />, desc: "Quick-deploy retractable banners perfect for exhibitions." },
-    { title: "Outdoor Branding", image: "/images/Digital and brand/New folder/Outdoor Branding.png", icon: <MapPin className="w-5 h-5 text-brand-blue" />, desc: "Massive, weather-proof solutions designed to capture attention from afar." },
-    { title: "Shop Branding", image: "/images/Digital and brand/New folder/Shop Branding.png", icon: <Building2 className="w-5 h-5 text-brand-blue" />, desc: "Complete physical space transformation including facias and in-store graphics." },
-    { title: "Event Branding", image: "/images/Digital and brand/New folder/Event Branding.png", icon: <Flag className="w-5 h-5 text-brand-blue" />, desc: "Cohesive visual experiences for trade shows, corporate events, and stages." },
-    { title: "Hoarding & Banner Printing", image: "/images/Digital and brand/New folder/Hoarding Banner Printing.png", icon: <Megaphone className="w-5 h-5 text-brand-blue" />, desc: "Large scale structural advertising designed for highway and construction sites." },
+    { title: "Standee Printing", image: "/images/services/standee-printing.webp", icon: <PanelTop className="w-5 h-5 text-brand-blue" />, desc: "Portable and impactful freestanding displays for stores and events." },
+    { title: "Roll-Up Standees", image: "/images/services/roll-up-standees.webp", icon: <CalendarDays className="w-5 h-5 text-brand-blue" />, desc: "Quick-deploy retractable banners perfect for exhibitions." },
+    { title: "Outdoor Branding", image: "/images/services/outdoor-branding.webp", icon: <MapPin className="w-5 h-5 text-brand-blue" />, desc: "Massive, weather-proof solutions designed to capture attention from afar." },
+    { title: "Shop Branding", image: "/images/services/shop-branding.webp", icon: <Building2 className="w-5 h-5 text-brand-blue" />, desc: "Complete physical space transformation including facias and in-store graphics." },
+    { title: "Event Branding", image: "/images/services/event-branding.webp", icon: <Flag className="w-5 h-5 text-brand-blue" />, desc: "Cohesive visual experiences for trade shows, corporate events, and stages." },
+    { title: "Hoarding & Banner Printing", image: "/images/services/hoarding-banner-printing.webp", icon: <Megaphone className="w-5 h-5 text-brand-blue" />, desc: "Large scale structural advertising designed for highway and construction sites." },
   ];
 
   return (

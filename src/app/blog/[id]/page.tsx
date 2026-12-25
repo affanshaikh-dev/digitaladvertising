@@ -37,14 +37,14 @@ export default async function BlogDetailPage({
   const { id } = await params;
   
   const blogImages: Record<string, string> = {
-    "1": "/images/Work that speaks/Retail Store Branding.png",
-    "2": "/images/Work that speaks/Corporate Printing.png",
-    "3": "/images/Work that speaks/Outdoor Campaign.png",
-    "4": "/images/Work that speaks/EXHIBITION Event Branding.png",
-    "5": "/images/Technology impression/Digital Production Press.png",
-    "6": "/images/Digital and brand/Digital Printing/Eco-Solvent Printing.png",
+    "1": "/images/projects/retail-store-branding.webp",
+    "2": "/images/projects/corporate-printing.webp",
+    "3": "/images/projects/outdoor-campaign.webp",
+    "4": "/images/projects/exhibition-event-branding.webp",
+    "5": "/images/machines/digital-production-press.webp",
+    "6": "/images/services/eco-solvent-printing.webp",
   };
-  const headerImage = blogImages[id] || "/images/Work that speaks/Retail Store Branding.png";
+  const headerImage = blogImages[id] || "/images/projects/retail-store-branding.webp";
 
   // Placeholder data for dynamic blog post
   const blogTitle = "The Future of Large Format Printing in Retail Environments";

@@ -8,25 +8,25 @@ import { ArrowRight, CheckCircle2, Image as ImageIcon, Info, Layers } from 'luci
 import { ImageFallback } from '@/components/ui/ImageFallback';
 
 const SERVICE_IMAGES: Record<string, string> = {
-  "flex-printing": "/images/Digital and brand/Digital Printing/Flex Printing.png",
-  "star-flex-printing": "/images/Digital and brand/Digital Printing/Star Flex Printing.png",
-  "vinyl-printing": "/images/Digital and brand/Digital Printing/Vinyl Printing.png",
-  "eco-solvent-printing": "/images/Digital and brand/Digital Printing/Eco-Solvent Printing.png",
-  "uv-eco-printing": "/images/Digital and brand/Digital Printing/Uv Eco Printing.png",
-  "high-resolution-digital-printing": "/images/Digital and brand/Digital Printing/High Resolution Digital Printing.png",
-  "standee-printing": "/images/Digital and brand/New folder/Standee Printing.png",
-  "roll-up-standees": "/images/Digital and brand/New folder/Roll-Up Standees.png",
-  "outdoor-branding": "/images/Digital and brand/New folder/Outdoor Branding.png",
-  "shop-branding": "/images/Digital and brand/New folder/Shop Branding.png",
-  "event-branding": "/images/Digital and brand/New folder/Event Branding.png",
-  "hoarding-banner-printing": "/images/Digital and brand/New folder/Hoarding Banner Printing.png",
-  "hoarding-and-banner-printing": "/images/Digital and brand/New folder/Hoarding Banner Printing.png",
+  "flex-printing": "/images/services/flex-printing.webp",
+  "star-flex-printing": "/images/services/star-flex-printing.webp",
+  "vinyl-printing": "/images/services/vinyl-printing.webp",
+  "eco-solvent-printing": "/images/services/eco-solvent-printing.webp",
+  "uv-eco-printing": "/images/services/uv-eco-printing.webp",
+  "high-resolution-digital-printing": "/images/services/high-resolution-digital-printing.webp",
+  "standee-printing": "/images/services/standee-printing.webp",
+  "roll-up-standees": "/images/services/roll-up-standees.webp",
+  "outdoor-branding": "/images/services/outdoor-branding.webp",
+  "shop-branding": "/images/services/shop-branding.webp",
+  "event-branding": "/images/services/event-branding.webp",
+  "hoarding-banner-printing": "/images/services/hoarding-banner-printing.webp",
+  "hoarding-and-banner-printing": "/images/services/hoarding-banner-printing.webp",
 };
 
 export default function ServiceDetailPage() {
   const params = useParams();
   const slug = typeof params?.slug === 'string' ? params.slug : '';
-  const heroImage = SERVICE_IMAGES[slug] || "/images/Digital and brand/Digital Printing/Flex Printing.png";
+  const heroImage = SERVICE_IMAGES[slug] || "/images/services/flex-printing.webp";
   
   const formattedTitle = slug.split('-').map(word => word.charAt(0).toUpperCase() + word.slice(1)).join(' ');
 
@@ -192,13 +192,13 @@ export default function ServiceDetailPage() {
               className="grid grid-cols-2 md:grid-cols-3 gap-6"
             >
               <div className="relative h-[250px] rounded-3xl overflow-hidden bg-gray-100">
-                <ImageFallback src="/images/Work that speaks/Retail Store Branding.png" alt="Retail store branding sample" sizes="(max-width: 768px) 50vw, 33vw" className="w-full h-full object-cover hover:scale-110 transition-transform duration-500" />
+                <ImageFallback src="/images/projects/retail-store-branding.webp" alt="Retail store branding sample" sizes="(max-width: 768px) 50vw, 33vw" className="w-full h-full object-cover hover:scale-110 transition-transform duration-500" />
               </div>
               <div className="relative h-[250px] rounded-3xl overflow-hidden bg-gray-100">
-                <ImageFallback src="/images/Work that speaks/Outdoor Campaign.png" alt="Outdoor campaign sample" sizes="(max-width: 768px) 50vw, 33vw" className="w-full h-full object-cover hover:scale-110 transition-transform duration-500" />
+                <ImageFallback src="/images/projects/outdoor-campaign.webp" alt="Outdoor campaign sample" sizes="(max-width: 768px) 50vw, 33vw" className="w-full h-full object-cover hover:scale-110 transition-transform duration-500" />
               </div>
               <div className="relative h-[250px] rounded-3xl overflow-hidden bg-gray-100">
-                <ImageFallback src="/images/Work that speaks/EXHIBITION Event Branding.png" alt="Exhibition branding sample" sizes="(max-width: 768px) 50vw, 33vw" className="w-full h-full object-cover hover:scale-110 transition-transform duration-500" />
+                <ImageFallback src="/images/projects/exhibition-event-branding.webp" alt="Exhibition branding sample" sizes="(max-width: 768px) 50vw, 33vw" className="w-full h-full object-cover hover:scale-110 transition-transform duration-500" />
               </div>
             </motion.div>
           )}

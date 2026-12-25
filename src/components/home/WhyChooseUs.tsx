@@ -8,25 +8,25 @@ export const WhyChooseUs = () => {
       id: "01",
       title: "Quality First",
       description: "High-quality materials, accurate colors and professional finishing.",
-      image: "/images/Why businesses choose/Quality First.png",
+      image: "/images/why-choose/quality-first.webp",
     },
     {
       id: "02",
       title: "Modern Technology",
       description: "Advanced printing technology for consistent and detailed output.",
-      image: "/images/Why businesses choose/Modern Technology.png",
+      image: "/images/why-choose/modern-technology.webp",
     },
     {
       id: "03",
       title: "Fast Execution",
       description: "Efficient production processes for time-sensitive campaigns.",
-      image: "/images/Why businesses choose/Fast Execution.png",
+      image: "/images/why-choose/fast-execution.webp",
     },
     {
       id: "04",
       title: "Complete Solutions",
       description: "From printing to branding execution, everything under one roof.",
-      image: "/images/Why businesses choose/Complete Solutions.png",
+      image: "/images/why-choose/complete-solutions.webp",
     }
   ];
 

@@ -11,49 +11,49 @@ export const Industries = () => {
       title: "Real Estate",
       description: "Site branding, hoardings, banners and property marketing.",
       icon: <Building2 className="w-6 h-6" />,
-      image: "/images/Industries We Serve/Real Estate.png"
+      image: "/images/industries/real-estate.webp"
     },
     {
       id: "retail",
       title: "Retail & Showrooms",
       description: "Store branding, displays and promotional graphics.",
       icon: <ShoppingBag className="w-6 h-6" />,
-      image: "/images/Industries We Serve/Retail & Showrooms.png"
+      image: "/images/industries/retail-showrooms.webp"
     },
     {
       id: "events",
       title: "Events & Exhibitions",
       description: "Standees, backdrops, signage and event branding.",
       icon: <Calendar className="w-6 h-6" />,
-      image: "/images/Industries We Serve/Events & Exhibitions.png"
+      image: "/images/industries/events-exhibitions.webp"
     },
     {
       id: "corporate",
       title: "Corporate",
       description: "Business stationery, reports, brochures and branding.",
       icon: <Briefcase className="w-6 h-6" />,
-      image: "/images/Industries We Serve/Corporate.png"
+      image: "/images/industries/corporate.webp"
     },
     {
       id: "restaurants",
       title: "Restaurants & Hospitality",
       description: "Menus, signage, promotional graphics and displays.",
       icon: <Utensils className="w-6 h-6" />,
-      image: "/images/Industries We Serve/Restaurants & Hospitality.png"
+      image: "/images/industries/restaurants-hospitality.webp"
     },
     {
       id: "education",
       title: "Education",
       description: "Student IDs, certificates, brochures and event materials.",
       icon: <GraduationCap className="w-6 h-6" />,
-      image: "/images/Industries We Serve/Education.png"
+      image: "/images/industries/education.webp"
     },
     {
       id: "healthcare",
       title: "Healthcare",
       description: "Hospital signage, brochures, ID cards and promotional materials.",
       icon: <HeartPulse className="w-6 h-6" />,
-      image: "/images/Industries We Serve/Healthcare.png"
+      image: "/images/industries/healthcare.webp"
     }
   ];
 
