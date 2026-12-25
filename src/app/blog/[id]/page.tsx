@@ -36,6 +36,16 @@ export default async function BlogDetailPage({
 }) {
   const { id } = await params;
   
+  const blogImages: Record<string, string> = {
+    "1": "/images/Work that speaks/Retail Store Branding.png",
+    "2": "/images/Work that speaks/Corporate Printing.png",
+    "3": "/images/Work that speaks/Outdoor Campaign.png",
+    "4": "/images/Work that speaks/EXHIBITION Event Branding.png",
+    "5": "/images/Technology impression/Digital Production Press.png",
+    "6": "/images/Digital and brand/Digital Printing/Eco-Solvent Printing.png",
+  };
+  const headerImage = blogImages[id] || "/images/Work that speaks/Retail Store Branding.png";
+
   // Placeholder data for dynamic blog post
   const blogTitle = "The Future of Large Format Printing in Retail Environments";
   const date = "October 24, 2026";
@@ -64,10 +74,12 @@ export default async function BlogDetailPage({
         </h1>
       </div>
 
-      <div className="w-full h-[400px] md:h-[500px] rounded-[32px] overflow-hidden mb-16">
+      <div className="relative w-full h-[400px] md:h-[500px] rounded-[32px] overflow-hidden mb-16">
         <ImageFallback 
-          src="https://images.unsplash.com/photo-1600861194942-f883de0dfe96?auto=format&fit=crop&q=80&w=1200" 
-          alt="Blog Header" 
+          src={headerImage}
+          alt={blogTitle}
+          sizes="(max-width: 900px) 100vw, 900px"
+          priority
           className="w-full h-full object-cover"
         />
       </div>

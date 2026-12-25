@@ -7,9 +7,26 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { ArrowRight, CheckCircle2, Image as ImageIcon, Info, Layers } from 'lucide-react';
 import { ImageFallback } from '@/components/ui/ImageFallback';
 
+const SERVICE_IMAGES: Record<string, string> = {
+  "flex-printing": "/images/Digital and brand/Digital Printing/Flex Printing.png",
+  "star-flex-printing": "/images/Digital and brand/Digital Printing/Star Flex Printing.png",
+  "vinyl-printing": "/images/Digital and brand/Digital Printing/Vinyl Printing.png",
+  "eco-solvent-printing": "/images/Digital and brand/Digital Printing/Eco-Solvent Printing.png",
+  "uv-eco-printing": "/images/Digital and brand/Digital Printing/Uv Eco Printing.png",
+  "high-resolution-digital-printing": "/images/Digital and brand/Digital Printing/High Resolution Digital Printing.png",
+  "standee-printing": "/images/Digital and brand/New folder/Standee Printing.png",
+  "roll-up-standees": "/images/Digital and brand/New folder/Roll-Up Standees.png",
+  "outdoor-branding": "/images/Digital and brand/New folder/Outdoor Branding.png",
+  "shop-branding": "/images/Digital and brand/New folder/Shop Branding.png",
+  "event-branding": "/images/Digital and brand/New folder/Event Branding.png",
+  "hoarding-banner-printing": "/images/Digital and brand/New folder/Hoarding Banner Printing.png",
+  "hoarding-and-banner-printing": "/images/Digital and brand/New folder/Hoarding Banner Printing.png",
+};
+
 export default function ServiceDetailPage() {
   const params = useParams();
   const slug = typeof params?.slug === 'string' ? params.slug : '';
+  const heroImage = SERVICE_IMAGES[slug] || "/images/Digital and brand/Digital Printing/Flex Printing.png";
   
   const formattedTitle = slug.split('-').map(word => word.charAt(0).toUpperCase() + word.slice(1)).join(' ');
 
@@ -43,8 +60,10 @@ export default function ServiceDetailPage() {
         className="w-full h-[400px] md:h-[500px] rounded-[40px] overflow-hidden mb-16 relative shadow-2xl shadow-black/10"
       >
         <ImageFallback 
-          src="https://images.unsplash.com/photo-1598522325052-16e6d1fdd28c?auto=format&fit=crop&q=80&w=1600" 
-          alt={formattedTitle} 
+          src={heroImage}
+          alt={formattedTitle}
+          sizes="(max-width: 1380px) 100vw, 1380px"
+          priority
           className="w-full h-full object-cover"
         />
         <div className="absolute inset-0 bg-gradient-to-t from-brand-navy/60 to-transparent"></div>
@@ -172,14 +191,14 @@ export default function ServiceDetailPage() {
               transition={{ duration: 0.3 }}
               className="grid grid-cols-2 md:grid-cols-3 gap-6"
             >
-              <div className="h-[250px] rounded-3xl overflow-hidden bg-gray-100">
-                <ImageFallback src="/images/hero-showcase.jpg" alt="Gallery 1" className="w-full h-full object-cover hover:scale-110 transition-transform duration-500" />
+              <div className="relative h-[250px] rounded-3xl overflow-hidden bg-gray-100">
+                <ImageFallback src="/images/Work that speaks/Retail Store Branding.png" alt="Retail store branding sample" sizes="(max-width: 768px) 50vw, 33vw" className="w-full h-full object-cover hover:scale-110 transition-transform duration-500" />
               </div>
-              <div className="h-[250px] rounded-3xl overflow-hidden bg-gray-100">
-                <ImageFallback src="https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&q=80&w=600" alt="Gallery 2" className="w-full h-full object-cover hover:scale-110 transition-transform duration-500" />
+              <div className="relative h-[250px] rounded-3xl overflow-hidden bg-gray-100">
+                <ImageFallback src="/images/Work that speaks/Outdoor Campaign.png" alt="Outdoor campaign sample" sizes="(max-width: 768px) 50vw, 33vw" className="w-full h-full object-cover hover:scale-110 transition-transform duration-500" />
               </div>
-              <div className="h-[250px] rounded-3xl overflow-hidden bg-gray-100">
-                <ImageFallback src="https://images.unsplash.com/photo-1600861194942-f883de0dfe96?auto=format&fit=crop&q=80&w=600" alt="Gallery 3" className="w-full h-full object-cover hover:scale-110 transition-transform duration-500" />
+              <div className="relative h-[250px] rounded-3xl overflow-hidden bg-gray-100">
+                <ImageFallback src="/images/Work that speaks/EXHIBITION Event Branding.png" alt="Exhibition branding sample" sizes="(max-width: 768px) 50vw, 33vw" className="w-full h-full object-cover hover:scale-110 transition-transform duration-500" />
               </div>
             </motion.div>
           )}

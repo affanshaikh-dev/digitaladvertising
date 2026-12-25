@@ -7,9 +7,22 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { CheckCircle2, Image as ImageIcon, Info, Target } from 'lucide-react';
 import { ImageFallback } from '@/components/ui/ImageFallback';
 
+const INDUSTRY_IMAGES: Record<string, string> = {
+  "real-estate": "/images/Industries We Serve/Real Estate.png",
+  "retail": "/images/Industries We Serve/Retail & Showrooms.png",
+  "events": "/images/Industries We Serve/Events & Exhibitions.png",
+  "events-exhibitions": "/images/Industries We Serve/Events & Exhibitions.png",
+  "corporate": "/images/Industries We Serve/Corporate.png",
+  "restaurants": "/images/Industries We Serve/Restaurants & Hospitality.png",
+  "hospitality": "/images/Industries We Serve/Restaurants & Hospitality.png",
+  "education": "/images/Industries We Serve/Education.png",
+  "healthcare": "/images/Industries We Serve/Healthcare.png",
+};
+
 export default function IndustryDetailPage() {
   const params = useParams();
   const slug = typeof params?.slug === 'string' ? params.slug : '';
+  const heroImage = INDUSTRY_IMAGES[slug] || "/images/Industries We Serve/Corporate.png";
   
   const formattedTitle = slug.split('-').map(word => word.charAt(0).toUpperCase() + word.slice(1)).join(' ');
 
@@ -43,8 +56,10 @@ export default function IndustryDetailPage() {
         className="w-full h-[400px] md:h-[500px] rounded-[40px] overflow-hidden mb-16 relative shadow-2xl shadow-black/10"
       >
         <ImageFallback 
-          src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&q=80&w=1600" 
-          alt={formattedTitle} 
+          src={heroImage}
+          alt={formattedTitle}
+          sizes="(max-width: 1380px) 100vw, 1380px"
+          priority
           className="w-full h-full object-cover"
         />
         <div className="absolute inset-0 bg-gradient-to-t from-brand-navy/60 to-transparent"></div>
@@ -157,14 +172,14 @@ export default function IndustryDetailPage() {
               transition={{ duration: 0.3 }}
               className="grid grid-cols-2 md:grid-cols-3 gap-6"
             >
-              <div className="h-[250px] rounded-3xl overflow-hidden bg-gray-100">
-                <ImageFallback src="/images/hero-showcase.jpg" alt="Gallery 1" className="w-full h-full object-cover hover:scale-110 transition-transform duration-500" />
+              <div className="relative h-[250px] rounded-3xl overflow-hidden bg-gray-100">
+                <ImageFallback src="/images/Work that speaks/Retail Store Branding.png" alt="Retail branding sample" sizes="(max-width: 768px) 50vw, 33vw" className="w-full h-full object-cover hover:scale-110 transition-transform duration-500" />
               </div>
-              <div className="h-[250px] rounded-3xl overflow-hidden bg-gray-100">
-                <ImageFallback src="https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&q=80&w=600" alt="Gallery 2" className="w-full h-full object-cover hover:scale-110 transition-transform duration-500" />
+              <div className="relative h-[250px] rounded-3xl overflow-hidden bg-gray-100">
+                <ImageFallback src="/images/Work that speaks/EXHIBITION Event Branding.png" alt="Event branding sample" sizes="(max-width: 768px) 50vw, 33vw" className="w-full h-full object-cover hover:scale-110 transition-transform duration-500" />
               </div>
-              <div className="h-[250px] rounded-3xl overflow-hidden bg-gray-100">
-                <ImageFallback src="https://images.unsplash.com/photo-1600861194942-f883de0dfe96?auto=format&fit=crop&q=80&w=600" alt="Gallery 3" className="w-full h-full object-cover hover:scale-110 transition-transform duration-500" />
+              <div className="relative h-[250px] rounded-3xl overflow-hidden bg-gray-100">
+                <ImageFallback src="/images/Work that speaks/Corporate Printing.png" alt="Corporate printing sample" sizes="(max-width: 768px) 50vw, 33vw" className="w-full h-full object-cover hover:scale-110 transition-transform duration-500" />
               </div>
             </motion.div>
           )}

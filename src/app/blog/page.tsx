@@ -21,7 +21,7 @@ export default function BlogPage() {
       category: "Printing",
       description: "How new technologies are allowing brands to create more immersive in-store experiences using sustainable materials.",
       date: "Oct 24, 2026",
-      image: "https://images.unsplash.com/photo-1600861194942-f883de0dfe96?auto=format&fit=crop&q=80&w=800"
+      image: "/images/Work that speaks/Retail Store Branding.png"
     },
     {
       id: 2,
@@ -29,7 +29,7 @@ export default function BlogPage() {
       category: "Branding",
       description: "In an increasingly digital world, physical touchpoints like premium business cards and corporate stationery stand out more than ever.",
       date: "Oct 18, 2026",
-      image: "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&q=80&w=800"
+      image: "/images/Work that speaks/Corporate Printing.png"
     },
     {
       id: 3,
@@ -37,7 +37,7 @@ export default function BlogPage() {
       category: "Advertising",
       description: "Best practices for creating billboard and hoarding designs that communicate your message in 3 seconds or less.",
       date: "Oct 12, 2026",
-      image: "/images/hero-showcase.jpg"
+      image: "/images/Work that speaks/Outdoor Campaign.png"
     },
     {
       id: 4,
@@ -45,7 +45,7 @@ export default function BlogPage() {
       category: "Design",
       description: "Everything you need to print before your next major corporate exhibition or trade show.",
       date: "Oct 05, 2026",
-      image: "https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&q=80&w=800"
+      image: "/images/Work that speaks/EXHIBITION Event Branding.png"
     },
     {
       id: 5,
@@ -53,7 +53,7 @@ export default function BlogPage() {
       category: "Printing",
       description: "The difference between RGB, CMYK, and Pantone colors and why it matters for your corporate identity.",
       date: "Sep 28, 2026",
-      image: "https://images.unsplash.com/photo-1612444530582-fc66184b1635?auto=format&fit=crop&q=80&w=800"
+      image: "/images/Technology impression/Digital Production Press.png"
     },
     {
       id: 6,
@@ -61,7 +61,7 @@ export default function BlogPage() {
       category: "Business",
       description: "How to reduce your brand's carbon footprint by choosing the right materials and inks for your campaigns.",
       date: "Sep 20, 2026",
-      image: "https://images.unsplash.com/photo-1598522325052-16e6d1fdd28c?auto=format&fit=crop&q=80&w=800"
+      image: "/images/Digital and brand/Digital Printing/Eco-Solvent Printing.png"
     }
   ];
 
@@ -90,7 +90,8 @@ export default function BlogPage() {
             <div className="h-[240px] w-full overflow-hidden relative">
               <ImageFallback 
                 src={blog.image} 
-                alt={blog.title} 
+                alt={blog.title}
+                sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
                 className="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700"
               />
               <div className="absolute top-4 left-4 bg-white/90 backdrop-blur px-4 py-1.5 rounded-full text-xs font-bold text-brand-blue uppercase tracking-wider">
