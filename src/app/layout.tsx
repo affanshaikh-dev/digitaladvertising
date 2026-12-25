@@ -86,7 +86,7 @@ const structuredDataGraph = {
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": ["Organization", "LocalBusiness"],
+      "@type": "Organization",
       "@id": `${SITE_URL}/#organization`,
       name: SITE_NAME,
       url: SITE_URL,
@@ -94,7 +94,6 @@ const structuredDataGraph = {
       image: `${SITE_URL}${DEFAULT_OG_IMAGE}`,
       telephone: CONTACT_INFO.phone,
       email: CONTACT_INFO.email,
-      priceRange: "$$",
       address: {
         "@type": "PostalAddress",
         streetAddress: CONTACT_INFO.streetAddress,
@@ -112,6 +111,24 @@ const structuredDataGraph = {
       sameAs: CONTACT_INFO.sameAs,
       description:
         "Full-service digital printing, large-format outdoor advertising, LED signage, exhibition fabrication, and corporate branding solutions in Mumbai.",
+    },
+    {
+      "@type": "LocalBusiness",
+      "@id": `${SITE_URL}/#localbusiness`,
+      name: SITE_NAME,
+      url: SITE_URL,
+      image: `${SITE_URL}${DEFAULT_OG_IMAGE}`,
+      telephone: CONTACT_INFO.phone,
+      email: CONTACT_INFO.email,
+      priceRange: "$$",
+      address: {
+        "@type": "PostalAddress",
+        streetAddress: CONTACT_INFO.streetAddress,
+        addressLocality: CONTACT_INFO.city,
+        postalCode: CONTACT_INFO.postalCode,
+        addressCountry: CONTACT_INFO.country,
+      },
+      sameAs: CONTACT_INFO.sameAs,
       areaServed: "Mumbai, India & Global",
     },
     {
