@@ -1,0 +1,32 @@
+{
+  "$schema": "https://modelcontextprotocol.io/schemas/server-card.json",
+  "name": "global-advertising",
+  "version": "1.0.0",
+  "description": "Global Advertising digital printing, outdoor branding, and signage service catalog and quote portal.",
+  "url": "https://globaladver.com",
+  "endpoint": "https://globaladver.com/llms.txt",
+  "transport": "http",
+  "capabilities": {
+    "tools": {
+      "listChanged": false
+    },
+    "resources": {
+      "subscribe": false,
+      "listChanged": false
+    }
+  },
+  "tools": [
+    {
+      "name": "get_company_info",
+      "description": "Returns Global Advertising contact details, Mumbai address, and service overview."
+    },
+    {
+      "name": "list_services",
+      "description": "Returns the list of digital printing and physical branding services offered."
+    },
+    {
+      "name": "open_quote_page",
+      "description": "Navigates or returns the URL to request a custom printing or branding quote."
+    }
+  ]
+}

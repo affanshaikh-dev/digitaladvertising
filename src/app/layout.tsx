@@ -2,7 +2,8 @@ import type { Metadata, Viewport } from "next";
 import { Inter } from "next/font/google";
 import "./globals.css";
 import { ClientLayoutWrapper } from "@/components/layout/ClientLayoutWrapper";
-import { DEFAULT_OG_IMAGE, SITE_NAME, SITE_URL } from "@/lib/seo";
+import { WebMcpTools } from "@/components/seo/WebMcpTools";
+import { CONTACT_INFO, DEFAULT_OG_IMAGE, SITE_NAME, SITE_URL } from "@/lib/seo";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -81,31 +82,63 @@ export const metadata: Metadata = {
   },
 };
 
-const organizationJsonLd = {
+const structuredDataGraph = {
   "@context": "https://schema.org",
-  "@type": "ProfessionalService",
-  name: SITE_NAME,
-  url: SITE_URL,
-  image: `${SITE_URL}${DEFAULT_OG_IMAGE}`,
-  telephone: "+91 8291823626",
-  email: "globaladv2017@gmail.com",
-  address: {
-    "@type": "PostalAddress",
-    streetAddress:
-      "Shop No. 13, Ground Floor, Shafi Estate, Near Munjal Nagar Complex, GM Highway Signal, Chembur (W)",
-    addressLocality: "Mumbai",
-    postalCode: "400089",
-    addressCountry: "IN",
-  },
-  description:
-    "Full-service digital printing, large-format outdoor advertising, LED signage, exhibition fabrication, and corporate branding solutions.",
-  areaServed: "Mumbai, India & Global",
-  serviceType: [
-    "Large Format Printing",
-    "Outdoor Advertising & Hoardings",
-    "Retail & Shop Branding",
-    "Exhibition & Event Displays",
-    "UV Flatbed & Offset Printing",
+  "@graph": [
+    {
+      "@type": ["Organization", "LocalBusiness"],
+      "@id": `${SITE_URL}/#organization`,
+      name: SITE_NAME,
+      url: SITE_URL,
+      logo: `${SITE_URL}/images/home-bg.webp`,
+      image: `${SITE_URL}${DEFAULT_OG_IMAGE}`,
+      telephone: CONTACT_INFO.phone,
+      email: CONTACT_INFO.email,
+      priceRange: "$$",
+      address: {
+        "@type": "PostalAddress",
+        streetAddress: CONTACT_INFO.streetAddress,
+        addressLocality: CONTACT_INFO.city,
+        postalCode: CONTACT_INFO.postalCode,
+        addressCountry: CONTACT_INFO.country,
+      },
+      contactPoint: {
+        "@type": "ContactPoint",
+        telephone: CONTACT_INFO.phone,
+        email: CONTACT_INFO.email,
+        contactType: "customer service",
+        availableLanguage: ["English", "Hindi"],
+      },
+      sameAs: CONTACT_INFO.sameAs,
+      description:
+        "Full-service digital printing, large-format outdoor advertising, LED signage, exhibition fabrication, and corporate branding solutions in Mumbai.",
+      areaServed: "Mumbai, India & Global",
+    },
+    {
+      "@type": "WebSite",
+      "@id": `${SITE_URL}/#website`,
+      url: SITE_URL,
+      name: SITE_NAME,
+      publisher: {
+        "@id": `${SITE_URL}/#organization`,
+      },
+    },
+    {
+      "@type": "Service",
+      "@id": `${SITE_URL}/#service`,
+      name: "Digital Printing & Physical Brand Solutions",
+      provider: {
+        "@id": `${SITE_URL}/#organization`,
+      },
+      areaServed: "Mumbai, India & Global",
+      serviceType: [
+        "Large Format Printing",
+        "Outdoor Advertising & Hoardings",
+        "Retail & Shop Branding",
+        "Exhibition & Event Displays",
+        "UV Flatbed & Offset Printing",
+      ],
+    },
   ],
 };
 
@@ -123,9 +156,10 @@ export default function RootLayout({
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
-            __html: JSON.stringify(organizationJsonLd),
+            __html: JSON.stringify(structuredDataGraph),
           }}
         />
+        <WebMcpTools />
         <ClientLayoutWrapper>{children}</ClientLayoutWrapper>
       </body>
     </html>
